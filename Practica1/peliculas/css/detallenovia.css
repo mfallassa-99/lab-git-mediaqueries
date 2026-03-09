@@ -1,0 +1,87 @@
+/* index.html — estilos específicos (sin media queries) */
+/*Explicación: Cuando la pantalla tenga 600px o más, el contenido pasará a dos
+columnas.
+Código a agregar:*/
+
+/*Explicación: Cuando la pantalla tenga 600px o más, el contenido pasará a dos
+columnas.
+Código a agregar:*/
+
+@media (min-width: 600px) {
+.grid { grid-template-columns: repeat(2, 1fr); }
+.hero-grid { grid-template-columns: 2fr 1fr; }
+}
+
+/*Explicación: Más columnas y mejor aprovechamiento del espacio.
+Código:*/
+@media (min-width: 1024px) {
+.wrapper { width: min(1300px, 92%); }}
+
+
+/*Explicación: Aumenta el tamaño del texto en pantallas grandes.
+Código:*/
+@media (min-width: 1024px) {
+body { font-size: 18px; }
+h1 { font-size: 2.5rem; }
+}
+
+/*Explicación: Oculta secciones que estorban en pantallas pequeñas.
+Código:*/
+@media (max-width: 599px) {
+.hero-card aside { display: none; }
+}
+
+
+/* hover */
+@media (min-width: 600px) {  /* cuando tenga una medida de 600px o menos se desactivará*/
+.card:hover{
+    transform: translateY(-5px);
+}    
+}
+
+/*pointer*/
+@media (pointer: fine) {  /*cuando pase el cursor(esto no pasará en los moviles ) frente a los links de nav se harán más grandes*/
+.nav-list a:hover {
+    transform: scale(1.1);
+}    
+}
+
+.fluid{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+
+/*prefers-reduced-motion* prenguntarle al profe*/ 
+
+
+@media (prefers-reduced-motion: reduce){
+    .hero-card video{
+        display:none;
+    }
+
+     .hero-card{
+        background-image:url("/img/movie3.png");
+        background-size:cover;
+        background-position:center;
+        height:400px;
+    }
+
+}
+
+
+@media screen and (min-height: 700px) {
+  body {
+    background-color: #3d1c34;
+  }
+}
+
+
+.card{
+    background-image:
+    linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.55)),
+    url("/img/movie3.png");
+   background-size: cover;
+   background-position: center;
+}
